@@ -26,3 +26,11 @@ def display_menu(result):
     print("  Q. Quit")
     print(f"Current result is: {result}")
     print()
+
+
+def get_number():
+    while True:
+        try:
+            return float(input("Enter number: "))
+        except ValueError:
+            print("Invalid input. Please enter a numeric value.")
