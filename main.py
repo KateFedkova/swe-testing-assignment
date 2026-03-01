@@ -14,3 +14,15 @@ def divide(a, b):
     if b == 0:
         raise ZeroDivisionError()
     return a / b
+
+
+def display_menu(result):
+    print()
+    print("  Addition       (+)")
+    print("  Subtraction    (-)")
+    print("  Multiplication (*)")
+    print("  Division       (/)")
+    print("  C. Clear")
+    print("  Q. Quit")
+    print(f"Current result is: {result}")
+    print()
